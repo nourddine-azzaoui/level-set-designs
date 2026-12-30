@@ -56,4 +56,5 @@ The first two commands use the saved results and take about a minute. The last t
 The threshold is T = 0.85. The Matern parameters (sigma, nu, kappa) are (0.3, 0.7, 0.4) for Example 1, (0.4, 0.7, 0.7) for Example 2 and the 50 random fields, and (0.7, 0.7, 0.2) for the non-sequential designs, unless a study changes them.
 
 The simulated field of Example 2 is in `stpa/data/example2.csv`. 
+
 Names of the strategies in the files: `MCls`, `ICls`, `GRls` (weight of the paper), `MCW`, `ICW`, `GRW` (weight of Picheny et al., 2010), `IC1` (unweighted integrated variance), `HYB5` and `HMC5` (hybrid strategies starting with GR or MC), `JCls` (joint criterion), `SUR` (stepwise uncertainty reduction).
